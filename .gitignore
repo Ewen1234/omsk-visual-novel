@@ -1,0 +1,10 @@
+# Результаты сборки: готовый RPM публикуется в разделе Releases
+RPMS/
+build/
+installroot/
+.mb2/
+*.rpm
+# Служебное
+*.user
+.DS_Store
+Thumbs.db
